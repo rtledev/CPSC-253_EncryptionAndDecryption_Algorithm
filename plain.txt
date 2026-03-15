@@ -1,0 +1,17 @@
+Project 2 Encryption Test
+
+Hello Professor,
+
+This file is used to test my custom encryption and decryption algorithm.
+The program reads a text file, encrypts it using multiple techniques,
+and then decrypts it back to the original content.
+
+Techniques used in the algorithm:
+1. Byte shifting
+2. Byte substitution
+3. Block transposition
+
+If the decrypted file matches this original text exactly,
+then the algorithm works correctly.
+
+Thank you.
